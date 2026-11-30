@@ -13,6 +13,8 @@ Currently at **TBC**, migrating reporting to Databricks. Focused on **dbt, dimen
 ## 🔧 Featured projects
 
 ### [yt_analytics](https://github.com/nikakarumidze/yt_analytics): dimensional model in dbt
+[![CI](https://github.com/nikakarumidze/yt_analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/nikakarumidze/yt_analytics/actions/workflows/ci.yml)
+
 YouTube channel analytics modeled as a star schema: an incremental fact table plus video, channel, category and date dimensions.
 - **SCD Type 2** channel history (dbt snapshot) with point-in-time joins from the fact
 - **Incremental merge** with a configurable lookback window for late-arriving data
@@ -23,6 +25,8 @@ YouTube channel analytics modeled as a star schema: an incremental fact table pl
 `dbt` `DuckDB` `SQL` `Power BI` `GitHub Actions`
 
 ### [media_analytics](https://github.com/nikakarumidze/media_analytics): engineering practices in dbt
+[![CI](https://github.com/nikakarumidze/media_analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/nikakarumidze/media_analytics/actions/workflows/ci.yml)
+
 Video and comment-sentiment pipeline with a focus on reliability and portability.
 - Sources with freshness config, deterministic deduplication and hash-based keys
 - Shared metric macros, contracts on the marts, **unit tests**, exposures for the dashboard
@@ -46,7 +50,9 @@ Video and comment-sentiment pipeline with a focus on reliability and portability
 
 **BI:** Power BI (DAX, PBIP) · Excel / Power Query
 
-**Engineering:** Python · Git · GitHub Actions · sqlfluff
+**Data engineering tooling:** Python · Git · GitHub Actions · sqlfluff
+
+**Software engineering:** TypeScript · Next.js · backend & API integrations · data structures & algorithms · OOP
 
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
@@ -58,6 +64,8 @@ Video and comment-sentiment pipeline with a focus on reliability and portability
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
 ---
 
